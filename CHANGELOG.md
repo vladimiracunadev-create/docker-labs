@@ -6,7 +6,15 @@ El formato sigue la idea de [Keep a Changelog](https://keepachangelog.com/es-ES/
 
 ## [Unreleased]
 
-_Sin cambios pendientes al momento._
+### Changed
+
+- `10-go-api`: Go 1.21 → 1.27 y runtime fijado en `alpine:3.24`.
+- `02-php-lamp/k8s`: el `hostPath` pasa a ser un marcador que se reemplaza antes de aplicar.
+- `.claude/settings.local.json` deja de versionarse.
+
+### Added
+
+- `.github/dependabot.yml` con revisión mensual agrupada.
 
 ---
 

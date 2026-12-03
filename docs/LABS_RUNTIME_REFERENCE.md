@@ -43,7 +43,7 @@ Los tamanos cambian por arquitectura, fecha y variant. Esta tabla sirve para pre
 | `07-rabbitmq-messaging` | Mensajeria asincrona | `rabbitmq`, `node` | `rabbitmq:3-management`, `node:20-alpine` | `~112 MB` management actual + `~46 MB` Node base | `2.5 GB` | Medio |
 | `08-prometheus-grafana` | Observabilidad | `prom/prometheus`, `grafana/grafana` | `prom/prometheus`, `grafana/grafana` | `~145.7 MB` Prometheus actual + `~200 MB` Grafana `12.3` | `4 GB` | Medio-alto |
 | `09-multi-service-app` | Portal operativo | `nginx`, `mongo`, `node` | `nginx:alpine`, `mongo:7`, `node:20-alpine` | `~34.5 MB` Nginx + `~1.18 GB` footprint local de `mongo:7` + `~46 MB` Node base | `4 GB` | Alto |
-| `10-go-api` | Servicio rapido y pequeno | `golang`, `alpine` | `golang:1.21-alpine`, `alpine:latest` | builder de Go alpine en decenas de MB; runtime `alpine` `~3.68 MB` | `1 GB` | Muy liviano |
+| `10-go-api` | Servicio rapido y pequeno | `golang`, `alpine` | `golang:1.27-alpine`, `alpine:3.24` | builder de Go alpine en decenas de MB; runtime `alpine` `~3.68 MB` | `1 GB` | Muy liviano |
 | `11-elasticsearch-search` | Busqueda e indexacion | `python`, `elasticsearch` | `python:3.12-slim`, `elasticsearch:8.11.0` | `~41 MB` Python base + `~741 MB` referencia oficial actual para Elasticsearch amd64 | `6 GB` | Pesado |
 | `12-jenkins-ci` | Integracion continua | `jenkins/jenkins` | `jenkins/jenkins:lts` | `~278 MB` en la imagen comunitaria reciente `latest`, con volumen persistente adicional | `4 GB` | Medio-alto |
 

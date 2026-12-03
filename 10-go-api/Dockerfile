@@ -1,9 +1,9 @@
-FROM golang:1.21-alpine AS build
+FROM golang:1.27-alpine AS build
 WORKDIR /app
 COPY . .
 RUN go build -o main .
 
-FROM alpine:latest
+FROM alpine:3.24
 RUN apk add --no-cache curl && \
     addgroup -S appuser && adduser -S -G appuser appuser
 COPY --from=build --chown=appuser:appuser /app/main .

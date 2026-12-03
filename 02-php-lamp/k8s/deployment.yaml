@@ -23,7 +23,7 @@ spec:
       volumes:
       - name: src-volume
         hostPath:
-          path: /c/docker-labs/docker-labs/02-php-lamp/src  # Ajusta la ruta absoluta
+          path: /RUTA/ABSOLUTA/A/docker-labs/02-php-lamp/src  # Reemplaza antes de aplicar
 ---
 apiVersion: apps/v1
 kind: Deployment

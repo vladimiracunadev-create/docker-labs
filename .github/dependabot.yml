@@ -1,0 +1,51 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
+
+  - package-ecosystem: npm
+    directories:
+      - /01-node-api
+      - /04-redis-cache
+      - /07-rabbitmq-messaging
+      - /09-multi-service-app/backend
+      - /dashboard-control
+    schedule:
+      interval: monthly
+    groups:
+      node:
+        update-types: [minor, patch]
+
+  - package-ecosystem: pip
+    directories:
+      - /03-python-api
+      - /05-postgres-api
+      - /11-elasticsearch-search
+    schedule:
+      interval: monthly
+    groups:
+      python:
+        update-types: [minor, patch]
+
+  - package-ecosystem: docker
+    directories:
+      - /01-node-api
+      - /02-php-lamp/docker/php
+      - /03-python-api
+      - /04-redis-cache
+      - /05-postgres-api
+      - /06-nginx-proxy
+      - /09-multi-service-app/backend
+      - /10-go-api
+      - /11-elasticsearch-search
+      - /dashboard-control
+    schedule:
+      interval: monthly
+    groups:
+      docker:
+        update-types: [minor, patch]
