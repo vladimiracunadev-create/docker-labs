@@ -140,7 +140,7 @@
       "id": "10-go-api",
       "name": "Go API",
       "description": "Servicio HTTP ligero para endpoints de alto rendimiento y utilidades rapidas.",
-      "stack": "Go 1.21",
+      "stack": "Go 1.27",
       "ports": [8084],
       "urls": [{ "label": "API", "url": "http://localhost:8084" }],
       "healthUrl": "http://localhost:8084/health",
